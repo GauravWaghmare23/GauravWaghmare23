@@ -1,14 +1,51 @@
-# 💫 About Me:
-Gaurav Waghmare<br><br>Full Stack Developer | MERN Stack | AI-Powered Web Applications<br><br>I am Gaurav Waghmare, a 3rd-year B.E. Computer Science (Data Science) student focused on building scalable full-stack systems and intelligent web applications. My work revolves around modern web architecture, real-time applications, and AI-integrated developer tools.<br><br>I strongly believe that software should not only function well but also deliver distinct user experiences and robust engineering foundations.
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gaurav%20Waghmare&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20AI%20Powered%20Apps&descAlignY=55&descSize=18" width="100%"/>
 
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![Expo](https://img.shields.io/badge/expo-1C1E24?style=for-the-badge&logo=expo&logoColor=#D04A37) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=react-router&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=GauravWaghmare23 &theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=GauravWaghmare23 &theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=GauravWaghmare23 &theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+(MERN);Building+AI+Powered+Web+Applications;Hackathon+Development+Lead;Open+Source+Contributor;Turning+Ideas+Into+Scalable+Products" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=GauravWaghmare23&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=GauravWaghmare23 &icon=0&color=0)](https://visitcount.itsvg.in)
 
+<div align="center">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake-dark.svg">
+<img alt="snake animation" src="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
+---
+
+# 🚀 About Me
+
+<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
+
+```yaml
+name: Gaurav Waghmare
+location: Nagpur, India
+education: B.E Computer Science Engineering (Data Science)
+
+specialization:
+  - Full Stack Development
+  - MERN Stack
+  - AI Powered Web Apps
+
+currently_building: AI Powered Browser IDE
+
+experience:
+  - Google Gemini Student Ambassador
+  - Social Winter of Code Contributor
+  - ECWoC Contributor
+  - Development Lead - Central India Hackathon
+
+philosophy: |
+  Software should not be boring.
+  Build systems that are scalable,
+  intelligent, and impactful.
