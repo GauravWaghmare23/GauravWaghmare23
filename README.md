@@ -6,88 +6,36 @@
 
 </div>
 
----
+Hi 👋 My name is Gaurav Waghmare
+================================
 
-# 🧠 WHO_AM_I
+* 🌍  I'm based in India
+* 🖥️  See my portfolio at [gaurav.exe](http://gaurav-exe.netlify.app)
+* ✉️  You can contact me at [gauravwaghmare95032@gmail.com](mailto:gauravwaghmare95032@gmail.com)
+* 🚀  I'm currently working on [Yes](http://devika-1-jxbb.onrender.com )
+* 🧠  I'm currently learning AI/ML Engineer | Full Stack Developer (MERN) | System Design Enthusiast
+* 👥  I'm looking to collaborate on Open-source projects and Full-stack SaaS platforms
+* 💬  Ask me about I focus on building systems that are not only functional but scalable, efficient, and impactful.
 
-```bash
-> Initializing Developer Profile...
-> Loading Identity Matrix...
-<img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-name: Gaurav Waghmare
-role: AI/ML Engineer + Full Stack Developer
-location: India
+<p align="left">
+<a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/c-colored.svg" alt="C" title="C" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/cpp/?view=msvc-170" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/cplusplus-colored.svg" alt="C++" title="C++" width="36" height="36" /></a><a href="https://docs.microsoft.com/en-us/dotnet/csharp/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/csharp-colored.svg" alt="C#" title="C#" width="36" height="36" /></a><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" alt="Git" title="Git" width="36" height="36" /></a><a href="https://www.oracle.com/java/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/java-colored.svg" alt="Java" title="Java" width="36" height="36" /></a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" alt="JavaScript" title="JavaScript" width="36" height="36" /></a><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/python-colored.svg" alt="Python" title="Python" width="36" height="36" /></a><a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/typescript-colored.svg" alt="TypeScript" title="TypeScript" width="36" height="36" /></a><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/gnubash-colored.svg" alt="GNU Bash" title="GNU Bash" width="36" height="36" /></a><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/visualstudiocode-colored.svg" alt="VS Code" title="VS Code" width="36" height="36" /></a><a href="https://reactjs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/react-colored.svg" alt="React" title="React" width="36" height="36" /></a><a href="https://nextjs.org/docs" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nextjs-colored-dark.svg" alt="NextJs" title="NextJs" width="36" height="36" /></a><a href="https://vitejs.dev/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vite-colored.svg" alt="Vite" title="Vite" width="36" height="36" /></a><a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/tailwindcss-colored.svg" alt="TailwindCSS" title="TailwindCSS" width="36" height="36" /></a><a href="https://redux.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/redux-colored.svg" alt="Redux" title="Redux" width="36" height="36" /></a><a href="https://ui.shadcn.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/shadcnui-colored-dark.svg" alt="Shadcn/ui" title="Shadcn/ui" width="36" height="36" /></a><a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" alt="NodeJS" title="NodeJS" width="36" height="36" /></a><a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored-dark.svg" alt="Express" title="Express" width="36" height="36" /></a><a href="https://graphql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/graphql-colored.svg" alt="GraphQL" title="GraphQL" width="36" height="36" /></a><a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" alt="MongoDB" title="MongoDB" width="36" height="36" /></a><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mysql-colored.svg" alt="MySQL" title="MySQL" width="36" height="36" /></a><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/postgresql-colored.svg" alt="PostgreSQL" title="PostgreSQL" width="36" height="36" /></a><a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" alt="Firebase" title="Firebase" width="36" height="36" /></a><a href="https://render.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/render-colored.svg" alt="Render" title="Render" width="36" height="36" /></a><a href="https://clerk.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/clerk-colored-dark.svg" alt="Clerk" title="Clerk" width="36" height="36" /></a><a href="https://supabase.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/supabase-colored.svg" alt="Supabase" title="Supabase" width="36" height="36" /></a><a href="https://metamask.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/metamask-colored.svg" alt="MetaMask" title="MetaMask" width="36" height="36" /></a><a href="https://solana.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/solana-colored.svg" alt="Solana" title="Solana" width="36" height="36" /></a><a href="https://polygon.technology/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/polygon-colored.svg" alt="Polygon" title="Polygon" width="36" height="36" /></a><a href="https://ipfs.io/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/ipfs-colored-dark.svg" alt="IPFS" title="IPFS" width="36" height="36" /></a><a href="https://cloud.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/googlecloud-colored.svg" alt="Google Cloud" title="Google Cloud" width="36" height="36" /></a><a href="https://www.linux.org" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/linux-colored.svg" alt="Linux" title="Linux" width="36" height="36" /></a><a href="https://aws.amazon.com" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/aws-colored-dark.svg" alt="Amazon Web Services" title="Amazon Web Services" width="36" height="36" /></a><a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/docker-colored.svg" alt="Docker" title="Docker" width="36" height="36" /></a>
+</p>
 
-mission: >
-  Build intelligent systems that scale globally,
-  automate workflows, and redefine user experience.
+### Socials
 
-core_domains:
-  - AI Powered Applications
-  - Scalable Web Systems
-  - Real-time Architectures
+<p align="left"> <a href="https://www.github.com/GauravWaghmare23" target="_blank" rel="noreferrer"> <picture> <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github-dark.svg" /> <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" /> <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" title="GitHub" /> </picture> </a></p>
+<a href="https://www.github.com/GauravWaghmare23" target="_blank" rel="noreferrer"><img
+src="https://img.shields.io/github/followers/GauravWaghmare23?logo=github&style=for-the-badge&color=0891b2&labelColor=1c1917" /></a>
+### Badges
 
-currently_building:
-  - AI Browser IDE
-  - Developer Collaboration Platform
+<b>My GitHub Stats</b>
 
-status: AVAILABLE_FOR_OPPORTUNITIES
-🧩 EXPERIENCE_MATRIX
-+ Google Gemini Student Ambassador (2026 - Present)
-! Leading AI workshops, ecosystem growth, community building
+<a href="http://www.github.com/GauravWaghmare23"><img src="https://github-readme-stats.vercel.app/api?username=GauravWaghmare23&show_icons=true&hide=&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&show_icons=true" alt="GauravWaghmare23's GitHub stats" /></a>
 
-+ Development Lead - Hackathon
-! Managing teams, system architecture decisions, execution
+<a href="http://www.github.com/GauravWaghmare23"><img src="https://github-readme-streak-stats.herokuapp.com/?user=GauravWaghmare23&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" /></a>
 
-+ Open Source Contributor (SWOC + ECWoC)
-! Contributing to scalable full-stack systems
-⚙️ TECH_STACK.SYSTEM
-> Loading Tech Modules...
-> SYSTEM_OPTIMIZED ✅
-<div align="center">
-CATEGORY	STACK
-Frontend	React • Next.js • Tailwind • Redux
-Backend	Node.js • Express • REST APIs
-Realtime	Socket.IO • WebSockets
-Database	MongoDB • Supabase • Redis
-AI/ML	Python • TensorFlow • PyTorch
-DevOps	Docker • Git • CI/CD
-</div>
-🧠 SYSTEM_ARCHITECTURE_FOCUS
-Distributed Systems Design
-Event-driven Architecture
-Scalable Backend Infrastructure
-AI + Web Integration
-Performance Optimization
-📊 CODING_STATS (LIVE SYSTEM)
-<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=GauravWaghmare23&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00FF9F&text_color=ffffff" /> <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=GauravWaghmare23&theme=transparent&hide_border=true&background=0D1117&ring=00FF9F&fire=00FF9F" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravWaghmare23&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00FF9F&text_color=ffffff" /> </div>
-🧠 PROBLEM_SOLVING_STATS
-platforms:
-  leetcode:
-    solved: 100+
-    focus: DSA + Problem Solving
+<a href="https://github.com/GauravWaghmare23" align="left"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravWaghmare23&langs_count=10&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true&locale=en&custom_title=Top%20%Languages" alt="Top Languages" /></a>
 
-  geeksforgeeks:
-    rank: Top Performer
-    problems_solved: 50+
+<b>Top Repositories</b>
 
-mindset: >
-  Consistency > Motivation
-  Systems > Hacks
-🐍 CONTRIBUTION_ENGINE
-<div align="center"> <img src="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake.svg" /> </div>
-🚀 FEATURED_ENGINEERING_AREAS
-⚡ Real-time collaborative systems
-🤖 AI-powered SaaS products
-🌐 Full-stack scalable platforms
-🧩 System design & backend architecture
-🧭 CURRENT_MISSION
-> Building next-gen AI developer tools
-> Optimizing for performance + scale
-> Target: Production-grade systems
-📬 CONNECT_PROTOCOL
-<div align="center"> <a href="https://github.com/GauravWaghmare23"> <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" /> </a> <a href="https://linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /> </a> <a href="mailto:your-email@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" /> </a> </div>
-<div align="center">
-⚡ SYSTEM_STATUS: ONLINE 🟢
-"Build systems. Scale impact."
-</div> ```
+<div width="100%" align="center"></div><br /><br /><br /><br /><br /><br /><br />
