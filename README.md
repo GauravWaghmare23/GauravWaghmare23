@@ -1,51 +1,93 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Gaurav%20Waghmare&fontSize=50&fontAlignY=35&animation=twinkling&fontColor=ffffff&desc=Full%20Stack%20Developer%20%7C%20MERN%20Stack%20%7C%20AI%20Powered%20Apps&descAlignY=55&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=240&section=header&text=GAURAV%20WAGHMARE&fontSize=55&fontAlignY=35&animation=fadeIn&fontColor=ffffff&desc=AI%20%7C%20FULL%20STACK%20ENGINEER%20%7C%20SYSTEM%20DESIGNER&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+(MERN);Building+AI+Powered+Web+Applications;Hackathon+Development+Lead;Open+Source+Contributor;Turning+Ideas+Into+Scalable+Products" />
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=GauravWaghmare23&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=2500&pause=800&color=00FF9F&center=true&vCenter=true&width=1000&lines=Designing+Scalable+Systems;Building+AI+Powered+Products;Real-time+Collaboration+Expert;MERN+Stack+Engineer;Turning+Ideas+Into+Production+Systems" />
 
 </div>
 
 ---
 
-<div align="center">
+# 🧠 WHO_AM_I
 
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake-dark.svg">
-<img alt="snake animation" src="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake.svg">
-</picture>
-
-</div>
-
----
-
-# 🚀 About Me
-
-<img align="right" alt="coding" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
-
-```yaml
+```bash
+> Initializing Developer Profile...
+> Loading Identity Matrix...
+<img align="right" width="400" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif">
 name: Gaurav Waghmare
-location: Nagpur, India
-education: B.E Computer Science Engineering (Data Science)
+role: AI/ML Engineer + Full Stack Developer
+location: India
 
-specialization:
-  - Full Stack Development
-  - MERN Stack
-  - AI Powered Web Apps
+mission: >
+  Build intelligent systems that scale globally,
+  automate workflows, and redefine user experience.
 
-currently_building: AI Powered Browser IDE
+core_domains:
+  - AI Powered Applications
+  - Scalable Web Systems
+  - Real-time Architectures
 
-experience:
-  - Google Gemini Student Ambassador
-  - Social Winter of Code Contributor
-  - ECWoC Contributor
-  - Development Lead - Central India Hackathon
+currently_building:
+  - AI Browser IDE
+  - Developer Collaboration Platform
 
-philosophy: |
-  Software should not be boring.
-  Build systems that are scalable,
-  intelligent, and impactful.
+status: AVAILABLE_FOR_OPPORTUNITIES
+🧩 EXPERIENCE_MATRIX
++ Google Gemini Student Ambassador (2026 - Present)
+! Leading AI workshops, ecosystem growth, community building
+
++ Development Lead - Hackathon
+! Managing teams, system architecture decisions, execution
+
++ Open Source Contributor (SWOC + ECWoC)
+! Contributing to scalable full-stack systems
+⚙️ TECH_STACK.SYSTEM
+> Loading Tech Modules...
+> SYSTEM_OPTIMIZED ✅
+<div align="center">
+CATEGORY	STACK
+Frontend	React • Next.js • Tailwind • Redux
+Backend	Node.js • Express • REST APIs
+Realtime	Socket.IO • WebSockets
+Database	MongoDB • Supabase • Redis
+AI/ML	Python • TensorFlow • PyTorch
+DevOps	Docker • Git • CI/CD
+</div>
+🧠 SYSTEM_ARCHITECTURE_FOCUS
+Distributed Systems Design
+Event-driven Architecture
+Scalable Backend Infrastructure
+AI + Web Integration
+Performance Optimization
+📊 CODING_STATS (LIVE SYSTEM)
+<div align="center"> <img height="180" src="https://github-readme-stats.vercel.app/api?username=GauravWaghmare23&show_icons=true&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00FF9F&text_color=ffffff" /> <img height="180" src="https://github-readme-streak-stats.herokuapp.com/?user=GauravWaghmare23&theme=transparent&hide_border=true&background=0D1117&ring=00FF9F&fire=00FF9F" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=GauravWaghmare23&layout=compact&theme=transparent&hide_border=true&bg_color=0D1117&title_color=00FF9F&text_color=ffffff" /> </div>
+🧠 PROBLEM_SOLVING_STATS
+platforms:
+  leetcode:
+    solved: 100+
+    focus: DSA + Problem Solving
+
+  geeksforgeeks:
+    rank: Top Performer
+    problems_solved: 50+
+
+mindset: >
+  Consistency > Motivation
+  Systems > Hacks
+🐍 CONTRIBUTION_ENGINE
+<div align="center"> <img src="https://raw.githubusercontent.com/GauravWaghmare23/GauravWaghmare23/output/github-contribution-grid-snake.svg" /> </div>
+🚀 FEATURED_ENGINEERING_AREAS
+⚡ Real-time collaborative systems
+🤖 AI-powered SaaS products
+🌐 Full-stack scalable platforms
+🧩 System design & backend architecture
+🧭 CURRENT_MISSION
+> Building next-gen AI developer tools
+> Optimizing for performance + scale
+> Target: Production-grade systems
+📬 CONNECT_PROTOCOL
+<div align="center"> <a href="https://github.com/GauravWaghmare23"> <img src="https://img.shields.io/badge/GitHub-000?style=for-the-badge&logo=github" /> </a> <a href="https://linkedin.com/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin" /> </a> <a href="mailto:your-email@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail" /> </a> </div>
+<div align="center">
+⚡ SYSTEM_STATUS: ONLINE 🟢
+"Build systems. Scale impact."
+</div> ```
