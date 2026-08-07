@@ -1,65 +1,177 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,100:1E3A5F&text=GAURAV%20WAGHMARE&fontColor=FFFFFF&fontSize=60&animation=fadeIn&fontAlignY=40&desc=AI%20%7C%20FULL%20STACK%20ENGINEER%20%7C%20SYSTEM%20DESIGNER&descAlignY=65"/>
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=30&duration=3000&pause=1000&color=00FFB3&center=true&vCenter=true&width=1000&lines=Building+AI+Powered+Products;Designing+Scalable+Systems;Developing+Real-Time+Applications;Machine+Learning+Explorer;Cloud+%7C+DevOps+%7C+MLOps;Turning+Ideas+Into+Production+Systems"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0F172A,100:1E3A5F&text=GAURAV%20WAGHMARE&fontColor=FFFFFF&fontSize=50&animation=fadeIn&fontAlignY=38&desc=Backend%20Engineer%20%7C%20Building%20AI-Integrated%20Production%20Systems&descAlignY=58&descSize=18"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=3000&pause=1000&color=00FFB3&center=true&vCenter=true&width=800&lines=Designing+Scalable+Backend+Systems;Building+with+Node.js+%2B+TypeScript;Exploring+LLMs%2C+RAG+%26+LangChain;Turning+Ideas+Into+Production+Software"/>
+
+<br/>
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=white)](#)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-waghmare2307)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gauravwaghmare95032@gmail.com)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/@Gaurav_t_weets_)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](#)
+
 </div>
 
----
+<br/>
 
-# 👋 Hi, I'm Gaurav Waghmare
+## 🧭 About Me
 
-### 🚀 AI Engineer | Full Stack Developer | System Design Enthusiast
+I'm a final-year Computer Science (Data Science) student building **production-style backend systems** — REST APIs, authentication, caching, and real-time infrastructure — and layering in **AI/LLM tooling** (RAG, LangChain, LangGraph) to build smarter applications rather than plain CRUD.
 
-# 💫 About Me:
-🔭 Building AI-powered tools, scalable web applications, and backend systems.<br>👯 Open to collaborating on Full-Stack, AI/ML, and Open Source projects.<br>🤝 Exploring Cloud Computing, Distributed Systems, and Production-Ready Architectures.<br>🌱 Learning Machine Learning, System Design, DevOps, and Software Engineering best practices.<br>💬 Ask me about MERN Stack, TypeScript, Python, DSA, Backend Development, and API Design.<br>⚡ Passionate about solving real-world problems through scalable and efficient software solutions.
+- 🔭 Currently building backend systems with **Node.js, Express, MongoDB, Redis**
+- 🤖 Exploring **LLM integration, RAG pipelines, and agentic workflows** with LangChain/LangGraph
+- 🏆 1st place across 3 hackathons/ideathons — DevFest Nagpur 2025, KDK Intercollegiate Ideathon, Suryodaya Debugging Competition
+- 🌐 **Google Gemini Student Ambassador** — running AI workshops and developer outreach
+- 🎯 Looking for **SWE / Backend / AI Engineering internships** — open to relocation
+- 💬 Ask me about: Backend architecture, System Design, MERN, TypeScript, Python, AI integrations
 
+<br/>
 
-## 🌐 Connect With Me:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_gaurav.waghmare_) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/gaurav-waghmare2307) [![X](https://img.shields.io/badge/X-black.svg?logo=X&logoColor=white)](https://x.com/@Gaurav_t_weets_) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:gauravwaghmare95032@gmail.com) 
+## 🧱 Tech Stack
 
-## 🛠 Tech Stack
+<table>
+<tr>
+<td valign="top" width="50%">
 
-### Languages
+**Languages**
+<br/>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+**Backend**
+<br/>
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white)
+![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socket.io&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
 
-### Frontend
+**AI / LLM**
+<br/>
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square)
+![OpenAI](https://img.shields.io/badge/LLM%20APIs-412991?style=flat-square&logo=openai&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-00B894?style=flat-square)
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Next JS](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux)
+</td>
+<td valign="top" width="50%">
 
-### Backend
+**Databases**
+<br/>
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express)
-![Socket.io](https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socket.io)
+**DevOps & Tools**
+<br/>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
 
-### Database
+**Frontend**
+<br/>
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-593D88?style=flat-square&logo=redux&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis)
+</td>
+</tr>
+</table>
 
-### DevOps & Cloud
+<br/>
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=GauravWaghmare23&theme=default&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://streak-stats.demolab.com/?user=GauravWaghmare23&theme=default&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=GauravWaghmare23&theme=default&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+## 🚀 Featured Projects
 
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=GauravWaghmare23&theme=radical&no-frame=true&no-bg=true&margin-w=4)
+<table>
+<tr>
+<td width="33%" valign="top">
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+### 📚 Learning Management System
+Production-oriented LMS with RBAC, order/course management, and admin workflows.
 
----
-[![](https://komarev.com/ghpvc/?username=GauravWaghmare23&icon=1&color=0)](https://visitcount.itsvg.in)
+**Stack:** Node.js · Express · TypeScript · MongoDB · Redis · Next.js · Docker
 
+- 🔐 JWT auth + refresh tokens + HTTP-only cookies
+- ⚡ Redis-backed caching layer
+- 🔔 Real-time notifications via Socket.io
+- 🐳 Fully containerized backend
+
+[**View Repo →**](#)
+
+</td>
+<td width="33%" valign="top">
+
+### 🚕 Ride-Hailing Backend
+Full ride-lifecycle backend with live matching and rider–captain communication.
+
+**Stack:** React · Node.js · Express · MongoDB · Socket.io
+
+- 📍 Real-time ride matching (WebSockets)
+- 🧩 Modular controller/service/middleware architecture
+- 🔐 Secure REST APIs with JWT auth
+
+[**View Repo →**](#)
+
+</td>
+<td width="33%" valign="top">
+
+### 🌾 AgriTrace
+Role-based agricultural supply chain platform for farmers, distributors, and retailers.
+
+**Stack:** Next.js · TypeScript · MongoDB
+
+- 📦 QR-based crop traceability
+- 🧑‍🌾 Multi-role access (farmer/distributor/retailer)
+- 🗄️ Scalable MongoDB schema for full crop lifecycle
+
+[**View Repo →**](#)
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.shion.dev/api?username=GauravWaghmare23&theme=default&hide_border=true&include_all_commits=true&count_private=true"/>
+<img height="165" src="https://streak-stats.demolab.com/?user=GauravWaghmare23&theme=default&hide_border=true"/>
+
+<br/>
+
+<img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=GauravWaghmare23&theme=default&hide_border=true&include_all_commits=true&count_private=true&layout=compact"/>
+
+</div>
+
+<br/>
+
+## 🏆 Trophies
+
+<div align="center">
+<img src="https://github-profile-trophy.vercel.app/?username=GauravWaghmare23&theme=radical&no-frame=true&no-bg=true&margin-w=4"/>
+</div>
+
+<br/>
+
+<div align="center">
+
+### 💭 Dev Quote of the Day
+
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical"/>
+
+<br/><br/>
+
+[![](https://komarev.com/ghpvc/?username=GauravWaghmare23&icon=github&color=00FFB3&style=for-the-badge)](https://visitcount.itsvg.in)
+
+**Thanks for stopping by — always open to backend / AI engineering conversations.** 🚀
+
+</div>
